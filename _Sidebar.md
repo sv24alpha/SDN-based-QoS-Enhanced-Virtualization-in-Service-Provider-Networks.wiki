@@ -1,2 +1,2 @@
 For more information please checkout the link below.
-(https://github.com/sv24alpha/SDN-based-QoS-Enhanced-Virtualization-in-Service-Provider-Network)
+(https://github.com/sv24alpha/SDN-based-QoS-Enhanced-Virtualization-in-Service-Provider-Networks.git)
